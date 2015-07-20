@@ -1,4 +1,6 @@
-# Setting up nginx as a reverse proxy for the backend
+# Backend setup
+
+## Setting up nginx as a reverse proxy for the backend
 
 ```sh
 # <ssh to the box>
@@ -36,7 +38,7 @@ sudo service nginx restart
 Now `nginx` should be all set to show a default page, and to proxy API requests
 to the backend.
 
-# Setting up the youpower backend
+## Setting up the youpower backend
 
 ```sh
 # <ssh to the box>
