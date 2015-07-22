@@ -22,7 +22,8 @@ location /api {
 ```
 
 This will proxy any requests beginning with `http://civis.tbm.tudelft.nl/api`
-to the backend service running at port `3000`.
+to the backend service running at port `3000`. A similar block can be added
+for location `/apidoc` if you want to expose the API documentation to the public.
 
 Also, to restore the same page that apache used to serve, change the `root` line
 in `/etc/nginx/sites-enabled/default` to the following:
