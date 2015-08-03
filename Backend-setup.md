@@ -65,20 +65,22 @@ Alternatively, detach using `ctrl-b`, followed by pressing the `d` key alone.
 To reattach, run 'tmux a'.
 
 ## Updating a running instance
-```
+
+```sh
 # <ssh to the box>
 
-# attach to the tmux session, if there is no session and this errors just run 'tmux'
+# Attach to the tmux session
+# Note: if there is no session and this errors just run 'tmux'
 tmux a
 
-# kill running instance with ctrl-c
+# Kill running instance with ctrl-c
 
-# make sure you are in the correct directory
+# Make sure you are in the correct directory
 cd ~/YouPower
 
-# update to latest master
+# Update to latest master
 git pull
 
-# start the backend
+# Start the backend
 npm start
 ```
