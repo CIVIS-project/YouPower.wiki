@@ -62,4 +62,23 @@ tmux new 'MONGO_URL=mongodb://localhost/youpower npm start'
 The backend is now running inside of a `tmux` session. You can safely close the
 ssh connection and the service will continue running in the background.
 Alternatively, detach using `ctrl-b`, followed by pressing the `d` key alone.
-To reattach, run 'tmux a'
+To reattach, run 'tmux a'.
+
+## Updating a running instance
+```
+# <ssh to the box>
+
+# attach to the tmux session, if there is no session and this errors just run 'tmux'
+tmux a
+
+# kill running instance with ctrl-c
+
+# make sure you are in the correct directory
+cd ~/YouPower
+
+# update to latest master
+git pull
+
+# start the backend
+npm start
+```
