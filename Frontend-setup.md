@@ -65,9 +65,9 @@ Run these commands:
 ```
 cd YouPower/frontend
 git pull
-npm install                                     # install missing build dependencies
-bower install                                   # install missing clientside dependencies
-gulp                                            # rebuilds frontend
+npm install                     # install missing build dependencies
+bower install                   # install missing clientside dependencies
+gulp                            # rebuilds frontend
 ```
 
 Now the frontend should be up to date with latest git master.
