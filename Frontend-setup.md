@@ -11,9 +11,21 @@ gulp                                     # builds frontend
 
 Now the built frontend should be in `YouPower/frontend/www`.
 
-### Nginx configuration
+Finally, let's create a symlink to `index.html` called `frontend.html`:
 
-To make it available, we have to configure nginx to try this directory for files
+```
+cd YouPower/frontend/www
+ln -s index.html frontend.html
+```
+
+This is needed since we already have an `index.html` on the web server, serving a
+front page of sorts for our project. We can configure nginx to try our frontend
+directory as a fallback for missing files, and this wouldn't work if we have two
+`index.html` files!
+
+### nginx configuration
+
+To make the frontend available to users, we have to configure nginx to try this directory for files
 that were not found in the default path, so edit `/etc/nginx/sites-enabled/default`
 with your favorite text editor and change the default location's config:
 
