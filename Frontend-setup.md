@@ -57,3 +57,17 @@ Finally, restart the nginx server to reload the configuration:
 ```
 sudo service nginx restart
 ```
+
+### Updating the frontend
+
+Run these commands:
+
+```
+cd YouPower/frontend
+git pull
+npm install                                     # install missing build dependencies
+bower install                                   # install missing clientside dependencies
+gulp                                            # rebuilds frontend
+```
+
+Now the frontend should be up to date with latest git master.
