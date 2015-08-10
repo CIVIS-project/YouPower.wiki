@@ -3,10 +3,10 @@
 ```
 git clone https://github.com/CIVIS-project/YouPower/
 cd YouPower/frontend
-npm install -g bower cordova ionic gulp         # install necessary tools for build
-npm install                                     # install build dependencies
-bower install                                   # install clientside dependencies
-gulp                                            # builds frontend
+npm install -g bower cordova ionic gulp  # install necessary tools for build
+npm install                              # install build dependencies
+bower install                            # install clientside dependencies
+gulp                                     # builds frontend
 ```
 
 Now the built frontend should be in `YouPower/frontend/www`.
