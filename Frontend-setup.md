@@ -1,4 +1,4 @@
-# Clone our repository and install the frontend's dependencies
+### Clone our repository and install the frontend's dependencies
 
 ```
 git clone https://github.com/CIVIS-project/YouPower/
@@ -10,6 +10,8 @@ gulp                                            # builds frontend
 ```
 
 Now the built frontend should be in `YouPower/frontend/www`.
+
+### Nginx configuration
 
 To make it available, we have to configure nginx to try this directory for files
 that were not found in the default path, so edit `/etc/nginx/sites-enabled/default`
