@@ -69,11 +69,8 @@ To reattach, run 'tmux a'.
 ```sh
 # <ssh to the box>
 
-# Attach to the tmux session
-# Note: if there is no session and this errors just run 'tmux'
-tmux a
-
-# Kill running instance with ctrl-c
+# Change to the youpower user
+sudo su youpower
 
 # Make sure you are in the correct directory
 cd ~/YouPower
@@ -82,5 +79,5 @@ cd ~/YouPower
 git pull
 
 # Start the backend
-npm start
+sudo service youpower restart
 ```
