@@ -78,6 +78,9 @@ cd ~/YouPower
 # Update to latest master
 git pull
 
+# Update the apidocs
+gulp apidoc
+
 # Start the backend
 sudo service youpower restart
 ```
