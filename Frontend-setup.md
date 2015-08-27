@@ -11,16 +11,16 @@ a user that has sudo privileges, change to the same directory as before, run the
 and switch back to the `youpower` user for the following step.
 
 ```
-cd                                             # change directory to your home folder
-git clone https://github.com/CIVIS-project/YouPower/ # clone the repository
-cd ~/YouPower/frontend                         # move into the frontend subdirectory
+cd                                            # change dir to home folder
+git clone https://github.com/CIVIS-project/YouPower/
+cd ~/YouPower/frontend                        # move into frontend subdir
 
 # NOTE: sudo rights needed, see above note for more
-sudo npm install -g bower cordova ionic gulp   # install necessary tools for build
+sudo npm install -g bower cordova ionic gulp  # necessary tools for build
 
-npm install                                    # install build dependencies
-bower install                                  # install clientside dependencies
-gulp                                           # builds frontend
+npm install                                   # install build dependencies
+bower install                                 # install clientside dependencies
+gulp                                          # builds frontend
 ```
 
 Now the built frontend should be in `~/YouPower/frontend/www`.
