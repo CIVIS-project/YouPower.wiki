@@ -1,20 +1,34 @@
 ### Clone our repository and install the frontend's dependencies
 
+NOTE: it's preferable to do this as a unprivileged user, on the TUD server
+we were using user `youpower`. If you're doing a clean install, you can create
+the user using `sudo useradd -m youpower` and then change to the user with `sudo
+su youpower`. After that you can proceed with installation as follows. Note however
+that sudo *will not work* as the `youpower` user, so anything requiring sudo should
+be ran with a user that has sudo privileges.
+
 ```
-git clone https://github.com/CIVIS-project/YouPower/
-cd YouPower/frontend
-npm install -g bower cordova ionic gulp  # install necessary tools for build
-npm install                              # install build dependencies
-bower install                            # install clientside dependencies
-gulp                                     # builds frontend
+cd                                                   # change directory to your home folder
+git clone https://github.com/CIVIS-project/YouPower/ # clone the repository
+cd ~/YouPower/frontend                               # move into the frontend subdirectory
+
+# NOTE: this next step requires sudo rights. The unprivileged user probably does not have
+them, so change to a user with sudo privileges before running this command. Remember to
+change directory to the same one as you did in the above step! And remember to switch to
+`youpower` user again after doing this step.
+sudo npm install -g bower cordova ionic gulp         # install necessary tools for build
+
+npm install                                          # install build dependencies
+bower install                                        # install clientside dependencies
+gulp                                                 # builds frontend
 ```
 
-Now the built frontend should be in `YouPower/frontend/www`.
+Now the built frontend should be in `~/YouPower/frontend/www`.
 
 Finally, let's create a symlink to `index.html` called `frontend.html`:
 
 ```
-cd YouPower/frontend/www
+cd ~/YouPower/frontend/www
 ln -s index.html frontend.html
 ```
 
@@ -44,7 +58,7 @@ the frontend is installed):
 
 ```
 location @frontend {
-        root /home/rasse/YouPower/frontend/www;
+        root /home/youpower/YouPower/frontend/www;
         try_files $uri $uri/ =404;
 }
 ```
@@ -58,7 +72,7 @@ location / {
 }
 
 location @frontend {
-        root /home/rasse/YouPower/frontend/www;
+        root /home/youpower/YouPower/frontend/www;
         try_files $uri $uri/ =404;
 }
 ...
@@ -75,7 +89,8 @@ sudo service nginx restart
 Run these commands:
 
 ```
-cd YouPower/frontend
+sudo su youpower                # change to the correct user
+cd ~/YouPower/frontend
 git pull
 npm install                     # install missing build dependencies
 bower install                   # install missing clientside dependencies
