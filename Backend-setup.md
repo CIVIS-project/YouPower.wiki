@@ -50,6 +50,8 @@ sudo apt-get install nodejs npm graphicsmagick git mongodb tmux
 # Debian installs nodejs in a weird path, let's fix that...
 sudo ln -s /usr/bin/nodejs /usr/bin/node
 
+# Here, change users to an unprivileged user, such as 'youpower'
+
 # Clone our repository and install its dependencies
 git clone https://github.com/CIVIS-project/YouPower/
 cd YouPower
